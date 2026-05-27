@@ -1,0 +1,50 @@
+body {
+    background: #11141a;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.stopwatch-container {
+    text-align: center;
+    background: #1e222b;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.timer-display {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 54px;
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+    color: white;
+}
+
+.start { background: #2ecc71; }
+.start:hover { background: #27ae60; }
+
+.stop { background: #e74c3c; }
+.stop:hover { background: #c0392b; }
+
+.reset { background: #f39c12; }
+.reset:hover { background: #d35400; }
